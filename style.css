@@ -21,3 +21,6 @@
 .footer-brand .brand-logo{width:26px;height:26px}
 .modal .eyebrow{color:#e6a2ff}
 @media(max-width:760px){.hero-art{right:-90px;top:190px;width:60%;opacity:.28}.hero{overflow:hidden}}
+.modal-backdrop[hidden] {
+  display: none !important;
+}
